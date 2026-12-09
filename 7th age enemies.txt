@@ -1,0 +1,95 @@
+7th age enemies
+
+1.werewolf
+2.orc
+3.troll
+4.Warg
+5.dragons
+6.giant spiders
+7.huorns
+8.balrogs
+9.barrow wights
+10.hummerhorns
+11. skinchangers
+12.stonegiants
+13.sandworms
+14.fell turtles
+15.giant eagles
+16. fell beasts
+17.mumakil
+18.half trolls
+19. ghuls
+20.watcher
+21.thuringwethil's spawn
+22. sea kings
+23.false fairies
+24.black numenorean liches
+25. corrupted entwives
+26. crebain
+27.kine of araw
+28. giant morgai fly
+29. dumbledors
+
+bosses
+Sauron of many forms,lord of the rings
+Morgoth,The first Dark Lord
+ancalagon the black
+ungoliant, the hungry
+Thuringwethil, the messenger
+Glaurung,poison tongue
+Witch king of angmar
+Dragluin and carathorn
+Gothmog, chief of balrogs
+herumor the black lord
+Khamul of the nine
+Celebrimbor, forgemaster of the rings
+Feanor, heartless oathsworn
+tulkas, the mighty
+aule the forgemaster
+mandos of the dead
+Manwe of the storms
+yvvanna of the earth
+Saruman,of many colours
+Galadriel,the witch
+Durin the mighty
+Meriadoc tooke , nazgul slayer
+the oathbreaker's king
+ar pharazon of numenor
+aragorn, last heir of isildur
+miriel of numenor
+
+
+
+
+7th age map(levels/zones)
+ALL LOCATIONS ARE OVERRUN BY SERVANTS OF DARKNESS AND BOSSES ()
+
+black numenorean isle of numenor
+Barad Dur
+Isengard
+Utumno
+angband
+ruins of the lamps
+ruins of the trees
+gates of night
+Menegroth
+Minas tirith 
+Isle of werewolves
+Nargathrond
+dorthonion
+dor lomin
+Brethil 
+ladros
+Goblin town
+Erebor
+blue mountaincity
+Estolad
+Umbar
+
+
+
+
+
+
+
+
